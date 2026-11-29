@@ -163,7 +163,7 @@ Trong VEDC có hai công đoạn dễ nhầm lẫn nhưng có chức năng khác
 | PA11 / PA12 | L298N IN1 / IN2 | Điều khiển chiều chạy băng chuyền |
 | PA15 | L298N ENA | Điều khiển PWM TIM2_CH1 remap; cần tháo jumper ENA trên module L298N |
 | PC14 | RELAY cấp nguồn PCB | Active low: `0` = bật, `1` = tắt |
-| PB6 / PB7 | INA219 SCL / SDA | Giao tiếp I²C để đo dòng điện |
+| PB6 / PB7 | INA219 SCL / SDA | Giao tiếp I2C để đo dòng điện |
 | PB10 / PB11 / PB12 | TFT ST7735 DC / RST / CS | Các tín hiệu điều khiển màn hình |
 | PB13 / PB15 | TFT ST7735 SCK / MOSI | Giao tiếp SPI2 để hiển thị |
 | PA6 / PA8 / PA7 | LED đỏ / vàng / xanh | Hiển thị trạng thái nguồn, Learn và Check |
