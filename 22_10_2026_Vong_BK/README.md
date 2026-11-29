@@ -18,7 +18,7 @@ Các mục tiêu chính gồm:
 - **Kiểm tra lỗi ngoại quan bằng AI:** Sử dụng camera USB để thu nhận hình ảnh, sau đó ESP32-S3 xử lý và so sánh đặc trưng ảnh với dữ liệu PCB mẫu đạt chuẩn.
 - **Kiểm tra dòng điện:** Chỉ thực hiện cấp nguồn và đo dòng đối với PCB đã vượt qua bước kiểm tra ngoại quan. `Imax` và `Iavg` được đánh giá theo giá trị trung bình và độ lệch chuẩn (σ).
 - **Học mẫu chuẩn trực tiếp trên thiết bị:** Lấy 5 ảnh và 5 mẫu dòng điện từ PCB đạt chuẩn để tạo Memory Bank và xác định ngưỡng kiểm tra cho điều kiện vận hành hiện tại.
-- **Hiển thị và giám sát:** Trình bày trạng thái hoạt động, kết quả PASS/FAIL, hình ảnh PCB và các vùng bất thường trên màn hình TFT và giao diện Web.
+- **Hiển thị và giám sát:** Trình bày trạng thái hoạt động, kết quả PASS/FAIL, hình ảnh PCB và các vùng bất thường trên giao diện Web.
 - **Phân chia nhiệm vụ giữa hai bộ xử lý:** STM32F103C8 tập trung điều khiển thiết bị; ESP32-S3 tập trung xử lý camera, AI, lưu dữ liệu học và cung cấp Web UI.
 
 ## 📂 Cấu trúc thư mục
